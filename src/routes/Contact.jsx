@@ -204,7 +204,7 @@ export default function Contact() {
       </div>
 
       {/* Contact Content */}
-      <div className="bg-white py-20 px-5 sm:px-24 block sm:flex gap-16 items-center">
+      <div className="bg-white py-20 px-5 sm:px-24 block sm:flex  items-center sm:justify-between ">
         {/* Contact Info */}
         <div className="max-w-xl flex flex-col gap-4">
      
@@ -324,8 +324,22 @@ export default function Contact() {
           <div className="md:w-1/5">
             <h3 className="font-semibold text-lg mb-3">Legal</h3>
             <ul className="space-y-2 text-base">
-              <li>Terms of Service</li>
-              <li>Privacy Policy</li>
+              
+              <li>
+                <Link to="/privacy-policy" className="hover:underline">
+                  Privacy Policy
+                </Link>
+              </li>
+              <li>
+                <Link to="/terms-of-service" className="hover:underline">
+                  Terms of Service
+                </Link>
+              </li>
+              <li>
+                <Link to="/cookie-policy" className="hover:underline">
+                  Cookie Policy
+                </Link>
+              </li>
             </ul>
           </div>
         </div>

@@ -190,26 +190,41 @@ export default function Blog() {
               <div>
                 <h2 className="font-extrabold text-white mb-4">Company</h2>
                 <ul className="space-y-3 text-gray-400 text-base font-normal">
-                  <li>Home</li>
-                  <li>Features</li>
-                  <li>Blog</li>
-                  <li>Contact</li>
+                  <li className='hover:underline'><Link to="/">Home</Link></li>
+                  {/* <li  className='hover:underline'>Features</li> */}
+                  {/* <li>Blog</li> */}
+                  <li  className='hover:underline'><Link to="/contact">Contact</Link></li>
                 </ul>
               </div>
-              <div>
+              {/* <div>
                 <h2 className="font-extrabold text-white mb-4">Resources</h2>
                 <ul className="space-y-3 text-gray-400 text-base font-normal">
                   <li>Documentation</li>
                   <li>API Reference</li>
                   <li>Tutorials</li>
                 </ul>
-              </div>
+              </div> */}
               <div>
                 <h2 className="font-extrabold text-white mb-4">Legal</h2>
                 <ul className="space-y-3 text-gray-400 text-base font-normal">
-                  <li>Privacy Policy</li>
-                  <li>Terms of Service</li>
-                  <li>Cookie Policy</li>
+                {/* import { Link } from 'react-router-dom'; */}
+
+<li>
+  <Link to="/privacy-policy" className="hover:underline">
+    Privacy Policy
+  </Link>
+</li>
+<li>
+  <Link to="/terms-of-service" className="hover:underline">
+    Terms of Service
+  </Link>
+</li>
+<li>
+  <Link to="/cookie-policy" className="hover:underline">
+    Cookie Policy
+  </Link>
+</li>
+
                 </ul>
               </div>
             </div>

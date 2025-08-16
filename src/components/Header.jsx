@@ -57,7 +57,7 @@ export default function Header() {
             aria-label="Start hiring"
             className="block w-full text-left font-semibold text-black bg-white border border-gray-300 rounded-full px-6 py-2 hover:shadow-[0_0_15px_0_rgba(0,0,0,0.15)] transition"
           >
-            Start hiring
+            <p className='flex justify-center items-center'>Start hiring</p>
           </Link>
         </div>
       )}
